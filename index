@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kokina · Yılbaşı buketi</title>
+<style>
+@font-face{font-family:KartYazisi;src:url(data:font/woff;base64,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) format("woff")}
+*{box-sizing:border-box}
+body{margin:0;background:#e5efd9;color:#364f3e;font-family:Georgia,serif}
+main{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-height:100svh;padding:clamp(28px,5svh,64px) 16px 28px;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#fbfae8 0%,#e4efd9 53%,#cddfc8 100%)}
+main:before{content:"";position:absolute;inset:14px;border:1px solid #899e734f;pointer-events:none}
+h1{position:relative;z-index:1;text-align:center;color:#97466f;font:normal clamp(32px,4.4vw,60px)/1.12 KartYazisi,Georgia,serif;margin:0 auto;padding:0 8px;max-width:100%;text-wrap:balance}
+#scene{display:block;width:min(100%,1080px);height:min(73svh,82vw);margin:auto 0;overflow:visible}
+button{position:relative;font:italic 16px Georgia;color:#395440;background:#f5f8e9;border:1px solid #98ab8e;border-radius:30px;padding:10px 20px;cursor:pointer}
+button:hover{background:white}
+.sprout,.berry{transform-box:fill-box;transform-origin:bottom center;animation:grow var(--time,1.4s) cubic-bezier(.2,.75,.3,1) var(--delay,0s) both}
+.berry{transform-origin:center;--time:.85s}
+@keyframes grow{from{opacity:0;transform:translateY(14px) scale(.45)}to{opacity:1;transform:none}}
+.float{animation:float var(--period,5s) ease-in-out var(--phase,0s) infinite}
+@keyframes float{0%,100%{transform:translateY(-8px) rotate(-3deg)}50%{transform:translateY(9px) rotate(3deg)}}
+.glint{animation:glint 3.8s ease-in-out var(--phase,0s) infinite}
+@keyframes glint{50%{opacity:.17}}
+@media(max-width:600px){#scene{width:105%;height:auto}h1{max-width:440px}}
+.dedication{width:fit-content;max-width:100%;display:flex;align-items:center;justify-content:center;gap:clamp(2px,1vw,15px)}
+.ribbon{width:clamp(29px,5vw,67px);height:auto;flex:none}.ribbon:last-child{transform:scaleX(-1)}.ribbon:last-child .glint{--phase:-1.8s}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important}}
+</style>
+<main>
+<div class="dedication"><svg class="ribbon" viewBox="0 0 68 62" aria-hidden="true">
+<g stroke="#93486d" stroke-width="1.2" stroke-linejoin="round">
+<path d="M34 27Q30 39 17 47L23 46 24 52Q36 43 37 28Z" fill="#c47798"/>
+<path d="M35 27Q42 39 48 40L44 42 46 48Q36 43 33 29Z" fill="#d99bb2"/>
+<path d="M34 26C14 2 5 11 11 23Q16 29 34 29Z" fill="#e9b6c7"/>
+<path d="M36 26C51 4 61 8 56 21Q52 28 36 29Z" fill="#d997b2"/>
+<path d="M15 19Q22 20 31 26M51 17Q44 20 38 25" fill="none"/>
+<ellipse cx="35" cy="27" rx="4.4" ry="3.4" fill="#a6537d"/></g>
+<g class="glint" fill="#bd9255"><path d="M7 33Q8 39 13 40Q8 41 7 47Q6 41 1 40Q6 39 7 33ZM58 29Q59 33 63 34Q59 35 58 39Q57 35 53 34Q57 33 58 29Z"/></g></svg><h1>Bu çiçek senin için dünyanın enn güzel kızı</h1><svg class="ribbon" viewBox="0 0 68 62" aria-hidden="true">
+<g stroke="#93486d" stroke-width="1.2" stroke-linejoin="round">
+<path d="M34 27Q30 39 17 47L23 46 24 52Q36 43 37 28Z" fill="#c47798"/>
+<path d="M35 27Q42 39 48 40L44 42 46 48Q36 43 33 29Z" fill="#d99bb2"/>
+<path d="M34 26C14 2 5 11 11 23Q16 29 34 29Z" fill="#e9b6c7"/>
+<path d="M36 26C51 4 61 8 56 21Q52 28 36 29Z" fill="#d997b2"/>
+<path d="M15 19Q22 20 31 26M51 17Q44 20 38 25" fill="none"/>
+<ellipse cx="35" cy="27" rx="4.4" ry="3.4" fill="#a6537d"/></g>
+<g class="glint" fill="#bd9255"><path d="M7 33Q8 39 13 40Q8 41 7 47Q6 41 1 40Q6 39 7 33ZM58 29Q59 33 63 34Q59 35 58 39Q57 35 53 34Q57 33 58 29Z"/></g></svg></div>
+<svg id="scene" viewBox="0 0 800 700" role="img" aria-labelledby="title">
+<title id="title">Kraft kâğıda sarılmış kırmızı kokina buketi, atkılı ayıcıklar, Noel Baba, kozalaklar ve altın ışıltılar</title>
+<defs>
+ <linearGradient id="kraft" x2=".9" y2=".8"><stop stop-color="#fff0cf"/><stop offset=".43" stop-color="#dfb07c"/><stop offset=".78" stop-color="#bf8056"/><stop offset="1" stop-color="#956042"/></linearGradient>
+ <linearGradient id="fold" x2=".7" y2="1"><stop stop-color="#fff4d8"/><stop offset=".6" stop-color="#ebc197"/><stop offset="1" stop-color="#bb815c"/></linearGradient>
+ <radialGradient id="red" cx=".31" cy=".25" r=".85"><stop stop-color="#ff9a68"/><stop offset=".27" stop-color="#ef5646"/><stop offset=".7" stop-color="#c52e31"/><stop offset="1" stop-color="#86252b"/></radialGradient>
+ <linearGradient id="scaleWood" x1="0" y1="1" x2=".45" y2="0"><stop stop-color="#412b22"/><stop offset=".42" stop-color="#694533"/><stop offset=".73" stop-color="#a07954"/><stop offset="1" stop-color="#cfac80"/></linearGradient>
+ <radialGradient id="coneCore" cx=".36" cy=".3" r=".84"><stop stop-color="#987253"/><stop offset="1" stop-color="#392a24"/></radialGradient>
+ <radialGradient id="glow"><stop stop-color="#ffefae" stop-opacity=".94"/><stop offset=".36" stop-color="#f7d37d" stop-opacity=".4"/><stop offset="1" stop-color="#f8d483" stop-opacity="0"/></radialGradient>
+ <radialGradient id="shadow"><stop stop-color="#71876b" stop-opacity=".32"/><stop offset="1" stop-color="#71876b" stop-opacity="0"/></radialGradient>
+</defs>
+<g id="decor"></g><g id="bouquet"></g>
+</svg><button id="replay" type="button">↻ &nbsp; Yeniden oynat</button>
+</main>
+<script>
+// Tüm çizimler SVG ile üretilir. Harici görsel veya kütüphane gerekmez.
+const ns = 'http://www.w3.org/2000/svg';
+function add(parent,tag,attrs={}) {
+  const el=document.createElementNS(ns,tag);
+  for(const [key,value] of Object.entries(attrs)) el.setAttribute(key,value);
+  parent.append(el);
+  return el;
+}
+const path=(p,d,fill,extra={})=>add(p,'path',{d,fill,...extra});
+const oval=(p,cx,cy,rx,ry,fill)=>add(p,'ellipse',{cx,cy,rx,ry,fill});
+const group=(p,transform='')=>add(p,'g',{transform});
+const decor=document.querySelector('#decor'), bouquet=document.querySelector('#bouquet');
+let seed=47;
+function random(){seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}
+function star(p,x,y,r){
+  const s=group(p,'translate('+x+' '+y+') scale('+r+')');
+  oval(s,0,0,2.3,2.3,'url(#glow)');
+ path(s,'M0 -1 Q.08 -.1 .72 0 Q.1 .08 0 1 Q-.08 .1 -.72 0 Q-.1 -.08 0 -1','#c4a161');
+  s.classList.add('glint');s.style.setProperty('--phase',-random()*4+'s');
+}
+function ornament(x,y,scale,kind,phase){
+ const base=group(decor,'translate('+x+' '+y+') scale('+scale+')');
+ const p=group(base);p.classList.add('float');p.style.setProperty('--phase',phase+'s');
+ if(kind==='bear'){
+  const fur='#b78059',inside='#edbea0';
+  oval(p,-19,-19,10,10,fur);oval(p,19,-19,10,10,fur);
+  oval(p,-19,-19,6,6,inside);oval(p,19,-19,6,6,inside);
+  oval(p,0,22,19,22,fur);oval(p,-13,41,10,7,'#a9714e');oval(p,13,41,10,7,'#a9714e');
+  oval(p,-19,19,7,12,fur);oval(p,19,19,7,12,fur);oval(p,0,-3,25,23,'#cf9b70');
+  oval(p,0,5,11,8,'#efd1ab');for(const dx of [-9,9])oval(p,dx,-6,2.1,2.7,'#422f28');
+  oval(p,0,1,3.8,2.5,'#52372d');path(p,'M0 3 Q0 9 -4 7 M0 3 Q0 9 4 7','none',{stroke:'#674738'});
+  path(p,'M-18 12 Q0 21 18 12 L18 19 Q0 29 -18 19Z M7 21 L16 19 23 36 13 39Z','#a73539');
+ }else if(kind==='polish'){
+  const bottle=group(p,'rotate(-12)');
+  add(bottle,'rect',{x:-6,y:-27,width:12,height:20,rx:2,fill:'#644553'});
+  path(bottle,'M-3 -25V-10','none',{stroke:'#bc9da9','stroke-width':1.4});
+  add(bottle,'rect',{x:-7,y:-9,width:14,height:4,rx:1,fill:'#d1ae78'});
+  path(bottle,'M-7 -5Q-15 -4 -15 3L-14 20Q-14 24 -10 24H10Q14 24 14 20L15 3Q15 -4 7 -5Z','#c9829a',{stroke:'#905970','stroke-width':1.2});
+  path(bottle,'M-10 1Q-12 4 -11 11','none',{stroke:'#ffebef','stroke-width':2.3,'stroke-linecap':'round'});
+  oval(bottle,0,9,5,6,'#ead2b5');
+ }else if(kind==='lipstick'){
+  const stick=group(p,'rotate(17)');
+  path(stick,'M-6 0V-17Q-6 -21 2 -27Q6 -30 6 -23V0Z','#984566');
+  path(stick,'M-5 -18Q-4 -23 3 -27Q6 -28 5 -24Q2 -20 -5 -18Z','#ce819d');
+  add(stick,'rect',{x:-8,y:-4,width:16,height:14,rx:1.5,fill:'#ceab78'});
+  add(stick,'rect',{x:-10,y:8,width:20,height:22,rx:3,fill:'#613f52'});
+  path(stick,'M-9 11H9','none',{stroke:'#e4c99b','stroke-width':2});
+  path(stick,'M-6 15V25','none',{stroke:'#97788b','stroke-width':1.5});
+ }else if(kind==='santa'){
+  const cream='#fff4da',coat='#b63d43';
+  oval(p,-11,34,9,6,'#503f38');oval(p,11,34,9,6,'#503f38');
+  path(p,'M-13 2 Q-24 11 -22 30 Q0 38 22 30 Q23 12 13 2Z',coat);
+  path(p,'M-19 21 Q0 26 19 21 L20 26 Q0 31 -20 26Z','#594237');
+  add(p,'rect',{x:-4,y:22,width:8,height:6,rx:1,fill:'#e7bd70'});
+  oval(p,-22,9,6,8,'#466549');oval(p,22,10,6,8,'#466549');
+  oval(p,0,-10,21,22,cream);oval(p,0,-13,17,15,'#f4c29d');
+  path(p,'M-18 -7 Q-14 -1 -7 -5 Q0 1 7 -5 Q14 -1 18 -7 Q22 9 2 19 Q-17 14 -18 -7Z',cream);
+  for(const x of [-7,7]) oval(p,x,-14,1.6,2,'#503b34');
+  oval(p,0,-8,4,3,'#da957d');
+  path(p,'M-20 -22 Q-13 -47 2 -47 Q15 -47 24 -33 L18 -30 Q12 -36 9 -34 L17 -23Z',coat);
+  path(p,'M-19 -25 Q0 -30 18 -25 Q22 -23 19 -18 Q0 -22 -19 -18 Q-23 -21 -19 -25Z',cream);
+  oval(p,24,-32,6,6,cream);
+ }else{
+  // Sap üstte, uç altta. Pullar uçtan sapa doğru üst üste çizilir.
+  const cone=group(p,'rotate('+(-12+phase*5)+')');
+  path(cone,'M-2 -28 Q-1 -36 6 -40 L9 -38 Q2 -32 2 -26Z','#685140');
+  path(cone,'M0 -30 C21 -33 29 -5 17 18 Q10 32 0 36 Q-14 32 -21 11 C-30 -11 -19 -29 0 -30Z','url(#coneCore)');
+  for(let row=8;row>=0;row--){
+   const y=-26+row*6.8;
+   const radius=6+16*Math.sin(Math.PI*(row+.9)/10.1);
+   const count=Math.max(2,Math.round(radius/4.3));
+   for(let i=0;i<count;i++){
+    const t=(i+.5)/count*2-1;
+    const x=t*radius, tilt=t*30+3*Math.sin(i*7+row);
+    const q=group(cone,'translate('+x+' '+(y-2*t*t+1.3*Math.sin(i*3+row))+') rotate('+tilt+')');
+    path(q,'M0 7 C-2 4 -5 2 -6 -3 L-3 -5 2 -6 6 -4 Q7 0 3 4Z','url(#scaleWood)',{stroke:'#503a2c','stroke-width':.6});
+    path(q,'M-5 -3 L-2 -4.7 2 -5.3 5 -3.9','none',{stroke:'#d2b48e','stroke-width':.8});
+    path(q,'M-2 -2 Q0 0 .6 3','none',{stroke:'#715039','stroke-width':.55});
+   }
+  }
+ }
+}
+ornament(72,288,.95,'bear',-1);ornament(726,427,.85,'bear',-3);
+ornament(112,483,.86,'cone',-2);ornament(693,185,.97,'cone',-.4);
+ornament(127,122,.78,'cone',-3.1);ornament(609,540,.71,'cone',-1.4);
+ornament(205,566,.85,'polish',-.7);
+ornament(730,545,.78,'lipstick',-3.5);
+ornament(657,309,1.1,'santa',-2.2);
+for(const [x,y,r] of [[174,209,9],[289,100,6],[616,246,10],[555,429,7],[169,372,8],[295,492,5],[505,560,9]])star(decor,x,y,r);
+for(let i=0;i<84;i++){const x=30+random()*740,y=28+random()*633;
+ if(i%6===0)star(decor,x,y,4+random()*6);else oval(decor,x,y,1.7,1.7,'#fffdf0');}
+function timed(p,delay,cls='sprout'){
+ const g=group(p);g.classList.add(cls);g.style.setProperty('--delay',delay+'s');return g;
+}
+function draw(){
+ seed=215;bouquet.replaceChildren();
+ oval(bouquet,405,632,113,14,'url(#shadow)');
+ const back=timed(bouquet,0);
+ path(back,'M392 508 Q338 465 237 352 L251 211 341 108 388 66 451 115 488 128 573 163 588 334 509 446 421 518Z','url(#kraft)');
+ const greens=['#234b37','#325a39','#48713c','#638444','#849946','#526f33'];
+ // Her dal farklı boyda ve açıda büyür. Yapraklar dalın iki yanına dizilir.
+ for(let i=0;i<95;i++){
+  const angle=(random()-.5)*2.12;
+  const length=160+random()*190;
+  const stem=group(bouquet,'translate('+(401+(random()-.5)*60)+' '+(414+random()*35)+') rotate('+angle*180/Math.PI+')');
+  const g=timed(stem,.35+random()*2.9), bend=(random()-.5)*42;
+  path(g,'M0 0 Q'+bend+' '+(-length*.5)+' 0 '+(-length),'none',{stroke:'#55683c','stroke-width':1.8});
+  for(let j=1;j<=8;j++){
+   const t=j/9,side=j%2?1:-1,yy=-length*t,xx=2*t*(1-t)*bend;
+   const width=8+random()*8,len=18+random()*24;
+   const leaf=group(g,'translate('+xx+' '+yy+') rotate('+(side*(24+random()*32))+')');
+   path(leaf,'M0 0 Q'+(-width)+' '+(-len*.55)+' 0 '+(-len)+' Q'+width+' '+(-len*.43)+' 0 0',greens[Math.floor(random()*greens.length)]);
+   path(leaf,'M0 0 Q-1 '+(-len*.4)+' 0 '+(-len*.83),'none',{stroke:'#b9c785','stroke-opacity':.48,'stroke-width':.65});
+  }
+ }
+ const wrap=timed(bouquet,.15);
+ path(wrap,'M244 360 Q290 407 378 414 Q490 427 573 334 Q548 417 504 468 L423 528 Q426 557 463 601 Q421 635 358 621 Q363 581 377 527 Q294 451 244 360Z','url(#kraft)');
+ path(wrap,'M250 367 Q318 404 390 417 Q422 440 478 449 Q430 467 385 495 Q322 460 250 367Z','url(#fold)');
+ path(wrap,'M572 338 Q546 401 490 432 Q415 463 371 516 Q423 515 454 490 Q531 439 572 338Z','url(#fold)');
+ path(wrap,'M377 518 Q402 523 426 508 L428 518 Q403 532 378 527Z M397 526 L410 523 398 592 391 582 383 586Z M410 523 L419 518 433 567 424 562 419 570Z','#b73536');
+ // Kırmızı salkımlar referanstaki gibi buketin tepesine ve ön yüzüne yayılır.
+ const clusters=[[332,140],[410,128],[478,157],[531,204],[258,209],[355,211],[435,218],[296,265],[508,268],[377,280],[451,305],[553,321],[270,335],[345,357],[408,383],[491,361],[388,420]];
+ clusters.forEach(([x,y],i)=>{
+  const p=timed(group(bouquet,'translate('+x+' '+y+')'),2.6+i*.14,'berry');
+  for(const [dx,dy] of [[-8,-7],[2,-10],[11,-4],[-13,3],[-3,0],[7,6],[-5,12]]){
+   const r=5+random()*2.3;oval(p,dx,dy,r,r*1.04,'url(#red)');oval(p,dx-1.6,dy-2.2,1.15,.8,'#ffd8ab');
+  }
+ });
+}
+draw();document.querySelector('#replay').addEventListener('click',draw);
+</script>
+</html>
